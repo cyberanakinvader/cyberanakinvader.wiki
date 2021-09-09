@@ -78,10 +78,6 @@ Here's a list of my real main accounts that is currently in my control.
 
 * https://www.plurk.com/cyberanakinvader (cyberanakinvader)
 
-**Minds**
-
-* https://www.minds.com/cyberanakinvader
-
 **SaidIt**
 
 * https://saidit.net/s/cyberanakinvader/ (cyberanakinvader, cyberanakin)
@@ -90,10 +86,17 @@ Here's a list of my real main accounts that is currently in my control.
 
 * https://spacehey.com/profile?id=118685
 
+**Minds**
+
+* https://www.minds.com/cyberanakinvader
+
 **Instagram**
 
 * http://instagram.com/cyberanakinvader/ (cyberanakinvader)
 
+**All The Tropes**
+
+* https://allthetropes.org/wiki/User:Cyberanakinvader (Cyberanakinvader)
 
 **Wikipedia**
 
