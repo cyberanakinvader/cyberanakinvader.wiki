@@ -1,4 +1,4 @@
-# IMPORTANT NOTICE: ALL OFFENSIVE CYBER OPERATIONS HAS BEEN SUSPENDED, SEE [HERE](http://cyberanakinvader.wordpress.com/2020/05/26/offensive-cyber-operations-ceasefire-notice/) FOR MORE DETAILS.
+# IMPORTANT NOTICE: ALL OFFENSIVE CYBER OPERATIONS HAS BEEN SUSPENDED, EXCEPT AGAINST TARGETS IN RUSSIA. SEE [HERE](https://cyberanakinvader.wordpress.com/2022/03/28/for-press-release-recommencement-of-the-cyber-operations-against-russia-in-the-wake-of-ukrainian-war/) FOR MORE DETAILS.
 
 **MY HACKTIVIST TARGETS**
 
