@@ -49,6 +49,10 @@ Here's a list of my real main accounts that is currently in my control.
 
 * https://mastodon.social/@cyberanakinvader (cyberanakinvader)
 
+**Bluesky**
+
+* https://bsky.app/profile/cyberanakinvader.bsky.social (cyberanakinvader)
+
 **ROBLOX**
 
 * https://www.roblox.com/users/115400135/profile (cyberanakinvader)
@@ -117,7 +121,5 @@ Here's a list of my real main accounts that is currently in my control.
 * http://boards.theforce.net/members/cyberanakinvader.1419587/ (theforce.net - non-active)
 
 * @cyberanakinvader on hackforums.net (non-active)
-
-* [Sub](https://pozzter.com/p/cyber-anakin) and [profile](https://pozzter.com/user/cyber-anakin-yhaxC) on Poozter
 
 * [@cyberanakinvader](https://social.weho.st/@cyberanakinvader) on social.weho.st
